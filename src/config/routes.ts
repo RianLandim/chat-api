@@ -15,6 +15,7 @@ export const DEFAULT: { [namespace]: () => RoutesConfig } = {
         { path: "/status", action: "status" },
         { path: "/swagger", action: "swagger" },
         { path: "/createChatRoom", action: "createChatRoom" },
+        { path: "/list-users", action: "list-users" },
       ],
 
       post: [{ path: "/add-user", action: "add-user" }],
