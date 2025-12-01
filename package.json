@@ -8,19 +8,29 @@
   },
   "dependencies": {
     "actionhero": "29.3.4",
-    "ws": "latest",
+    "bcrypt": "^6.0.0",
+    "drizzle-orm": "^0.44.7",
     "ioredis": "latest",
     "ioredis-mock": "latest",
-    "winston": "latest"
+    "pg": "^8.16.3",
+    "winston": "latest",
+    "ws": "latest",
+    "zod": "^4.1.13"
   },
   "devDependencies": {
-    "@types/node": "latest",
+    "@types/bcrypt": "^6.0.0",
+    "@types/formidable": "^3.4.6",
     "@types/glob": "latest",
     "@types/jest": "latest",
+    "@types/node": "latest",
+    "@types/pg": "^8.15.6",
+    "dotenv": "^17.2.3",
+    "drizzle-kit": "^0.31.7",
     "jest": "latest",
     "prettier": "latest",
     "ts-jest": "latest",
     "ts-node-dev": "latest",
+    "tsx": "^4.21.0",
     "type-fest": "latest",
     "typescript": "latest"
   },
@@ -34,7 +44,9 @@
     "pretest": "npm run build && npm run lint",
     "build": "tsc --sourceMap false --declaration",
     "lint": "prettier --check src/*/** __tests__/*/**",
-    "pretty": "prettier --write src/*/** __tests__/*/**"
+    "pretty": "prettier --write src/*/** __tests__/*/**",
+    "db:push": "drizzle-kit push",
+    "db:studio": "drizzle-kit studio"
   },
   "jest": {
     "testEnvironment": "node",

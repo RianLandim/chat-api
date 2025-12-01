@@ -10,6 +10,7 @@ dist
 
 # Node / NPM
 npm-debug.log
+.env
 
 # OS-specific weirdness
 .DS_Store
